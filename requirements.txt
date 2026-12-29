@@ -1,5 +1,5 @@
 joblib
 pandas
 rdkit
-scikit-learn
+scikit-learn==1.10.0
 streamlit
